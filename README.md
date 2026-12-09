@@ -29,7 +29,7 @@ This repository holds an attempt to predict loan approval probabilities using gr
 
 * Confirmed there are no missing values and no duplicate rows in train or test.
 * Dropped `id` from the features (kept only to build the submission).
-* **Scikit-learn models:** numerical features were median-imputed and standardized; categorical features were one-hot encoded (with `handle_unknown="ignore"`). All preprocessing sits inside a `Pipeline`, so it is fitted on the training split only, which prevents leakage.
+* **Scikit-learn models:** categorical features were one-hot encoded (with `handle_unknown="ignore"`). All preprocessing sits inside a `Pipeline`, so it is fitted on the training split only, which prevents leakage.
 * **CatBoost:** categorical features were converted to strings and passed in natively with `cat_features`. No one-hot encoding was needed.
 * Noted some unrealistic values (for example, `person_age` and `person_emp_length` up to 123). They were left as is because tree models are robust to them.
 
