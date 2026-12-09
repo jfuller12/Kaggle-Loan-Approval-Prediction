@@ -123,8 +123,6 @@ CatBoost's ROC curve sits above the other models across almost all false positiv
 * `Kaggle_Loan_Approval_Prediction.ipynb`: the full workflow, covering data loading and validation, EDA, preprocessing pipelines, training and comparing the models, blending, the final refit, and writing the submission file.
 * `figures/`: plots saved by the notebook and shown in this README.
 * `README.md`: this file.
-* `requirements.txt`: the Python packages needed.
-* `.gitignore`: keeps the competition data and `submission.csv` out of the repo.
 
 ### Software Setup
 
