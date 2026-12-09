@@ -8,7 +8,7 @@ This repository holds an attempt to predict loan approval probabilities using gr
 
 * **Definition of the task / challenge:** Given information about an applicant and the requested loan (age, income, employment length, home ownership, loan intent, loan grade, amount, interest rate, and credit history), predict the probability that the applicant is approved for the loan (`loan_status`). Submissions are evaluated with the area under the ROC curve (ROC-AUC).
 * **Approach:** I framed the problem as binary classification on tabular data. I compared a Logistic Regression baseline, Extra Trees, Random Forest, and CatBoost on a stratified 80/20 validation split. I also tested equal-weight probability blends of the top models, then refit the best approach on all labeled data to predict the test set.
-* **Summary of the performance achieved:** The best model, CatBoost, reached a validation ROC-AUC of **0.9559**, compared with 0.9046 for the Logistic Regression baseline. Blending did not beat CatBoost alone, so the final submission uses CatBoost. Public leaderboard ROC-AUC: **[ADD SCORE]**.
+* **Summary of the performance achieved:** The best model, CatBoost, reached a validation ROC-AUC of **0.9559**, compared with 0.9046 for the Logistic Regression baseline. Blending did not beat CatBoost alone, so the final submission uses CatBoost.
 
 ## Summary of Work Done
 
